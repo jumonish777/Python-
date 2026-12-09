@@ -1,0 +1,65 @@
+# ladder
+'''
+marks = int(input("enter your marks"))
+
+if marks >= 90 :
+    print("A grade")
+elif marks <= 80:
+    print("B grade")
+elif marks <= 70 :
+    print("C grade")
+elif marks <= 60:
+    print("D grade")
+else :
+    print("E grade")
+'''
+
+#nested
+
+'''age = int(input("whats your age ?"))
+if age >= 18 :
+    print("eligible to vote")
+
+    voter_id = input("do you have voter id (yes/no)")
+    if voter_id =="yes":
+        print("youre eligible to vote")
+    else:
+        print("youre not eligible to vote")
+else:
+    print("invalid")
+'''
+
+#match case
+
+'''a = int(input("enter a number"))
+b = int(input("enter a number"))
+
+print("1.Addition")
+print("2.Subtraction")
+print("3.Multiplication")
+print("4.Divison")
+
+operation = int(input("enter a operation"))
+
+match operation :
+    case 1 :
+        print("Addition is ",a+b)
+    case 2 :
+        if a > b:
+            print("Subtraction is ", a - b)
+        else:
+            print("Subtraction is ", b - a)
+    case 3 :
+        print("Multiplication is " , a*b)
+    case 4 :
+        if a < b :
+            print("division is " , a/b)
+        elif b < a :
+            print("division is " , b/a)
+        elif b != 0:
+            print("cant divide by zero")
+            
+    case _:
+        print("inavlid")
+'''
+        
