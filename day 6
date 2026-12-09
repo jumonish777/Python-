@@ -1,0 +1,19 @@
+#0 5 12 21 32 45
+
+'''count = 5
+result = 0
+while result <= 50:
+    print(result , end = " ")
+    result = result + count
+    count += 2'''
+
+#7 77 777 7777
+
+
+'''result = 7
+
+while result <= 7777:
+    print(result, end=" ")
+    result = result * 10 + 7'''
+
+
