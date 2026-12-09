@@ -1,0 +1,9 @@
+count1 = 0
+count2 = 1
+
+while count1<=50:
+    print(count1 , end=" ")
+    result = count1 + count2
+    count1 = count2
+    count2 = result
+
