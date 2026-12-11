@@ -1,0 +1,8 @@
+elements = (10,20,30,40,50,60,70,80,90)
+print("elements[1::2]" , elements[1::2])
+print("elements[:7:2]" , elements[:7:2])
+print("elements[::2]" , elements[::2])
+print("elements[0:8:2]" , elements[0:8:2])
+print("elements[0::-1]" , elements[0::-1])
+print("elements[-8::-1]" , elements[-8::-1])
+print("elements[-8:-1:2]" , elements[-8:-1:2])
