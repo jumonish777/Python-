@@ -1,9 +1,9 @@
-def factorial(n):
+def func(n):
     if n  == 1:
         return 7
     else:
-        result  = n + factorial(n-1)
+        result  = n + func(n-1)
 
     return result
 
-print(factorial(5))
+print(func(5))
