@@ -1,0 +1,23 @@
+class Student:
+    def get_s(self):
+        self.s_id = int(input("enter student id : "))
+        self.s_name = input("enter student name  : " )
+        
+        self.sub1 = int(input("enter subject1 mark : "))
+        self.sub2 = int(input("enter subject2 mark : "))
+        self.sub3 = int(input("enter subject3 mark : "))
+        self.sub4 = int(input("enter subject4 mark : "))
+        self.sub5 = int(input("enter subject5 mark : "))
+
+        self.totalmarks = self.sub1 + self.sub2 + self.sub3 + self.sub4 + self.sub5
+        self.avgmark = self.totalmarks / 5
+
+    def display_s(self):
+        print("student id : " , self.s_id)
+        print("student name : " , self.s_name)
+        print("total marks : " , self.totalmarks)
+        print("avg mark : "  , self.avgmark)
+
+std1 = Student()
+std1.get_s()
+std1.display_s()
