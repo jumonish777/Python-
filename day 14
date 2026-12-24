@@ -1,0 +1,41 @@
+#1.
+class Student:
+    def __init__(self):
+        self.name = "Monish"
+        self.age = 19
+
+    def display(self):
+        print("Name:", self.name)
+        print("Age:", self.age)
+
+s1 = Student()
+s1.display()
+
+#2.
+class Mobile:
+    def __init__(self):
+        self.brand = "Apple"
+        self.price = 80000
+
+    def display(self):
+        print("Brand:", self.brand)
+        print("Price:", self.price)
+
+m1 = Mobile()
+m1.display()
+
+#3.
+class Calculator:
+    def __init__(self):
+        self.a = 100
+        self.b = 50
+
+    def Addition(self):
+        print("Addition:", self.a + self.b)
+
+    def Subtraction(self):
+        print("Subtraction:", self.a - self.b)
+
+c1 = Calculator()
+c1.Addition()
+c1.Subtraction()
