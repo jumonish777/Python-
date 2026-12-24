@@ -1,0 +1,30 @@
+class Myclass:
+    def Intialize(self):
+        self.a = 444
+        self.b = 333
+
+    def Addition(self):
+        self.c = self.a + self.b
+        print("Addition is : " , self.c)
+
+class Myclass2(Myclass):
+    def Subtraction(self):
+        self.c = self.a - self.b
+        print("Subtraction is : " , self.c)
+
+class Myclass3(Myclass2):
+    def Multiplication(self):
+        self.c = self.a * self.b
+        print("multiplication is : " , self.c)
+
+class Myclass4(Myclass3):
+    def Division(self):
+        self.c = self.a / self.b
+        print("Division is : " ,self.c)
+
+m1 = Myclass4()
+m1.Intialize()
+m1.Addition()
+m1.Subtraction()
+m1.Multiplication()
+m1.Division()
